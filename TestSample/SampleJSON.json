@@ -1,0 +1,57 @@
+[
+  {
+    "ID": 1,
+    "IsUsed": false,
+    "Item": 
+    {
+        "name":"sword",
+        "damage":6.5,
+        "cost":9.5
+    },
+    "type":"weapon"
+  },
+    {
+    "ID": 2,
+    "IsUsed": false,
+    "Item": 
+    {
+        "name":"sword&shield",
+        "damage":7,
+        "cost":8
+    },
+    "type":"shield"
+  },
+      {
+    "ID": null,
+    "IsUsed": null,
+    "Item": 
+    {
+        "name":null,
+        "damage":null,
+        "cost":null
+    },
+    "type":"armor"
+  },
+    {
+    "ID": 4,
+    "IsUsed": true,
+    "Item": 
+    {
+        "name":"chest",
+        "damage":8,
+        "cost":null
+    },
+    "type":"armor"
+  },
+    {
+    "ID": 3,
+    "IsUsed": true,
+    "Item": 
+    {
+        "name":"chest",
+        "damage":0,
+        "cost":1
+    },
+    "type":"armor"
+  }
+]

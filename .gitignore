@@ -1,0 +1,21 @@
+# 构建产物
+dist/
+build/
+*.spec
+
+# 便携包
+Excel2Json_portable.zip
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 系统文件
+~$*
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
